@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Book Your Trip - WanderLust</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <div class="navbar-container">
+        <h1>WanderLust</h1>
+        <a href="index.html">Home</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="packages.html">Packages</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+        <a href="booking.html">Booking</a>
+    </div>
+
+    <!-- Page Title -->
+    <div class="page-banner">
+        <h2>Trip Registration Form</h2>
+        <p>Complete the details below to reserve your travel package</p>
+    </div>
+
+    <!-- Main Booking Form Container -->
+    <div class="booking-wrapper">
+        <div class="booking-card">
+            
+            <form>
+                
+                <!-- 1. Full Name -->
+                <div class="form-group">
+                    <label>Full Name:</label>
+                    <input type="text" placeholder="e.g. John Doe" required>
+                </div>
+
+                <!-- 2. Email Address -->
+                <div class="form-group">
+                    <label>Email Address:</label>
+                    <input type="email" placeholder="e.g. john@example.com" required>
+                </div>
+
+                <!-- 3. Phone Number -->
+                <div class="form-group">
+                    <label>Phone Number:</label>
+                    <input type="tel" placeholder="e.g. +1 234 567 8900" required>
+                </div>
+
+                <!-- 4. Destination / Package Selection -->
+                <div class="form-group">
+                    <label>Select Destination / Tour:</label>
+                    <select required>
+                        <option value="">-- Choose a Destination --</option>
+                        <option value="paris">Paris, France ($1,299)</option>
+                        <option value="tokyo">Tokyo, Japan ($1,499)</option>
+                        <option value="bali">Bali, Indonesia ($799)</option>
+                        <option value="swiss">Swiss Alps, Switzerland ($1,599)</option>
+                    </select>
+                </div>
+
+                <!-- 5. Travel Date -->
+                <div class="form-group">
+                    <label>Travel Start Date:</label>
+                    <input type="date" required>
+                </div>
+
+                <!-- 6. Number of Guests -->
+                <div class="form-group">
+                    <label>Number of Guests:</label>
+                    <input type="number" min="1" max="10" value="1" required>
+                </div>
+
+                <!-- Submit Button -->
+                <button type="submit" class="btn-submit">Confirm Booking</button>
+
+            </form>
+
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer-container">
+        <p>© 2026 WanderLust Travel Project. Created for Academic Purposes.</p>
+    </div>
+
+</body>
+</html>
